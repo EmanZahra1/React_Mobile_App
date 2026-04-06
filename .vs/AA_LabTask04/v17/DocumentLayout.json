@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Shabab\\Documents\\AA_LabTask04\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DEC6CE6E-1258-E27F-16D6-DEDDDAEAC1D1}|Assembly-CSharp.csproj|c:\\users\\shabab\\documents\\aa_labtask04\\assets\\scripts\\leaderboardmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEC6CE6E-1258-E27F-16D6-DEDDDAEAC1D1}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\leaderboardmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEC6CE6E-1258-E27F-16D6-DEDDDAEAC1D1}|Assembly-CSharp.csproj|c:\\users\\shabab\\documents\\aa_labtask04\\assets\\scripts\\firebasemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEC6CE6E-1258-E27F-16D6-DEDDDAEAC1D1}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\firebasemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FirebaseManager.cs",
+              "DocumentMoniker": "C:\\Users\\Shabab\\Documents\\AA_LabTask04\\Assets\\Scripts\\FirebaseManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\FirebaseManager.cs",
+              "ToolTip": "C:\\Users\\Shabab\\Documents\\AA_LabTask04\\Assets\\Scripts\\FirebaseManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\FirebaseManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAmwBAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T17:27:24.233Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LeaderboardManager.cs",
+              "DocumentMoniker": "C:\\Users\\Shabab\\Documents\\AA_LabTask04\\Assets\\Scripts\\LeaderboardManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\LeaderboardManager.cs",
+              "ToolTip": "C:\\Users\\Shabab\\Documents\\AA_LabTask04\\Assets\\Scripts\\LeaderboardManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\LeaderboardManager.cs",
+              "ViewState": "AgIAAJAAAAAAAAAAAAAiwK0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T17:26:57.644Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

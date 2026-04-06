@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "395971401064",
+    "project_id": "aavoider-b4aff",
+    "storage_bucket": "aavoider-b4aff.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:395971401064:android:d6f241f23b8b2a765072dd",
+        "android_client_info": {
+          "package_name": "com.test.fall2025"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA3r0mE4KmnvjlWEOju9OtOMrcOzwQ3av8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
